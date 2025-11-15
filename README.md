@@ -31,7 +31,7 @@ It's designed to eventually support **RAG**, **Google OAuth**, **auto-naming ses
 ---
 
 ## 🏗 Architecture
-
+```
 Frontend (React)
 │
 ├── Login → /api-token-auth/
@@ -48,6 +48,7 @@ Backend (Django + DRF)
 └── DeleteSessionAPIView
 │
 LangChain → Google Gemini
+```
 
 ---
 
